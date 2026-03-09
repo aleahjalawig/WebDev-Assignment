@@ -1,0 +1,218 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(219, 215, 215);
+    font-family: Arial, sans-serif;
+
+}
+
+.sidebar {
+    height: 100vh;
+    width: 200px;
+    background: #333;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    color: #61e11d;
+    background: #33333383;
+}
+
+.header {
+    margin-left: 200px;
+    background: #ff0000;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.main {
+    margin-left: 200px;
+    padding: 20px;
+    padding-bottom: 10px;
+
+}
+.footer {
+            position: fixed;
+            bottom: 0;
+            left: 200px; 
+            width: calc(100% - 200px);
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+
+        .footer-left, .footer-right {
+            font-weight: normal;
+            font-size: 1.2em;
+            color: black; 
+        }
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(14, 20, 22);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.box1 {
+     width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(3, 3, 3);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.box2 {
+    width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(19, 19, 19);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.box3 {
+    width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(15, 15, 15);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.box4 {
+    width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(11, 11, 10);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.box5 {
+    width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(27, 27, 25);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.box6 {
+    width: 200px;
+    height: 200px;
+    background: rgb(219, 215, 215);
+    border: 5px solid rgb(22, 22, 21);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+
+
+
+.box:hover {
+    background-color: red;
+    color: rgb(6, 6, 6);
+    
+}
+.box1:hover {
+    background-color: rgb(42, 94, 142);
+    color: whitesmoke;
+    
+}
+.box2:hover {
+    background-color: rgb(118, 118, 9);
+    color: whitesmoke;
+    
+}
+.box3:hover {
+    background-color: violet;
+    color: whitesmoke;
+    
+}
+.box4:hover {
+    background-color: rgb(20, 20, 203);
+    color: whitesmoke;
+    
+}
+.box5:hover {
+    background-color: rgb(99, 6, 69);
+    color: whitesmoke;
+    
+}
+.box6:hover {
+    background-color: rgb(191, 63, 133);
+    color: whitesmoke;
+    
+}
+
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #007bff;
+}
+
